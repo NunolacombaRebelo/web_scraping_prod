@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+beautifulsoup4
+yfinance
+h5py
+tables
+schedule
+matplotlib
+urllib3
+jupyterlab
+ipykernelS
+# use "pip install -r requirments.txt" in the terminal  to instal all the libraries

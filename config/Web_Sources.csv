@@ -1,0 +1,4 @@
+﻿source_name;category;url;data_to_extract;update_frequency;notes
+Worldometers;Health;https://www.worldometers.info/coronavirus/;total cases, total deaths, total recovered, active cases;Daily;Provides global COVID-19 statistics in a structured HTML table, making it more suitable for reproducible web scraping than dynamic weather pages.
+Yahoo Finance;Finance;https://finance.yahoo.com/quote/AAPL;stock price, previous close, volume;Daily / intraday;Provides real-time and historical financial data for selected stocks, allowing analysis of market behavior and price fluctuations over time.
+CoinGecko;Crypto;https://www.coingecko.com/en/coins/bitcoin;bitcoin price, market cap, volume;Continuous / daily;Provides up-to-date cryptocurrency market data, including price, market capitalization, and trading volume, supporting the analysis of trends and volatility in digital assets.
