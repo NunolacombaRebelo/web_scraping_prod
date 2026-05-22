@@ -1,4 +1,0 @@
-source_name,category,url,update_frequency,method,notes
-CoinGecko,Crypto,https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd,Daily,API,Collects cryptocurrency prices
-Yahoo Finance,Finance,https://finance.yahoo.com,Daily,Python library yfinance,Collects financial market data
-Worldometers,Health,https://www.worldometers.info/coronavirus/,Daily,Web scraping,Collects global coronavirus statistics
